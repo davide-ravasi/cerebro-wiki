@@ -160,7 +160,7 @@ es. `Spiega-lead: CORS 200 vs policy` oppure `Spiega-lead: linearizability`
 | Gio | Next Tier 1: **App Router** (checklist bass-sheets) — se ancora aperto | ☐ |
 | Ven | lab **#8b** capstone (skip #8 MCP finché non serve un caso vero) | ☐ |
 
-**Prox track (stesso branch, non chiuso):** (1) JSON-LD `partOfSeries.name` ≠ episode title (2) alert con `episodeError.message` (3) smoke Episode allineato alla nuova URL. Poi PR.
+**Prox track:** polish Episode (JSON-LD series url-only · error alert · smoke cold-link) ✓ 30/11 locale — poi PR + merge.
 
 ---
 
@@ -194,7 +194,7 @@ es. `Spiega-lead: CORS 200 vs policy` oppure `Spiega-lead: linearizability`
 | **Hook** | *4 layer: title/desc · canonical=`og:url`=route id · OG/Twitter share · JSON-LD = tipo schema.org. Episode: `useParams` id ≠ `episode_number`. Show: `TVSeries` solo se `showData`.* |
 | **Skill** | rilettura / Spiega-lead se serve |
 | **Dove** | [[map-frontend-seo]] · `sources/react/raw/track-em-all-seo-helmet-jsonld.md` |
-| **Bookmark** | Ruolo JSON-LD ✓ 28/10 · sitemap ✓ 02/11. **Episode deep-link** ✓ core 30/11 (route show/season/episode + RQ; no `location.state`). **Apri:** LD `partOfSeries.name` · error alert · smoke. **GSC no per ora.** **Un giorno:** JSON-LD enrich · entity URL in sitemap — [[map-frontend-seo]]. |
+| **Bookmark** | Ruolo JSON-LD ✓ 28/10 · sitemap ✓ 02/11. **Episode deep-link** ✓ core+polish 30/11 (route show/season/episode + RQ; LD series url-only; smoke cold-link). **GSC no per ora.** **Un giorno:** JSON-LD enrich · entity URL in sitemap — [[map-frontend-seo]]. |
 
 ### track-em-all — Episode URL = source of truth (deep link)
 
@@ -203,7 +203,7 @@ es. `Spiega-lead: CORS 200 vs policy` oppure `Spiega-lead: linearizability`
 | **Hook** | *Se la pagina deve aprirsi da sola, l’identità sta nell’URL (`showId`/`season`/`episode`), non in `location.state`. State = ottimizzazione di navigazione interna; deep link / refresh / share richiedono fetch by params (come Person).* |
 | **Skill** | ripasso / Spiega-lead se serve |
 | **Dove** | `EpisodePage.tsx` · `App.tsx` route · `EpisodeCard` Link · track `docs/TODO-LIST.md` In Progress |
-| **Bookmark** | Core ✓ 30/11. **Prox sessione:** 3 nits (LD series name · `episodeError` msg · smoke) → PR. |
+| **Bookmark** | Core+polish ✓ 30/11 (LD series url-only · error alert · smoke cold-link). **Prox:** PR + merge · sitemap se serve. |
 
 ### track-em-all — first-load / bundle / `React.lazy`
 
