@@ -155,7 +155,7 @@ es. `Spiega-lead: CORS 200 vs policy` oppure `Spiega-lead: linearizability`
 | Giorno | Piano (1 riga) | Fatto? |
 |--------|----------------|:------:|
 | Lun 30/11 | track: **Episode deep-link by URL** ✓ · **+ Fowler cap. 1** ✓ (~44/44 pezzo metodo) | ☑ |
-| Mar | Fowler da ~**p.38/44** → chiudere pezzo metodo — **fatto in anticipo Lun 30/11** | ☑ |
+| Mar 1/12 | Fowler **cap. 3 Bad Smells** ◐ ~4/14 pp (Mysterious Name · Duplicated Code · Long Function · Long Parameter List) | ◐ |
 | Mer | ripasso ufficio: HITL/leve **oppure** Episode nits / SEO corto | ☐ |
 | Gio | Next Tier 1: **App Router** (checklist bass-sheets) — se ancora aperto | ☐ |
 | Ven | lab **#8b** capstone (skip #8 MCP finché non serve un caso vero) | ☐ |
@@ -334,7 +334,7 @@ es. `Spiega-lead: CORS 200 vs policy` oppure `Spiega-lead: linearizability`
 |------|--------|----------|
 | DDIA cap. 9 | Lettura ✓ · generale **2/2** ✓ 01/10 · **5 gap ZK ✓ 24/09** | **Archivio** (chiuso studio doppio passaggio) |
 | DDIA cap. 9–10 | Path **chiuso** 21/10 (9 doppio passaggio · 10 MR/joins/output) | Archivio · Q&A joins opz. · 11–12 surplus |
-| **Fowler Refactoring 2ª** | `reading` · **30/11** **cap. 1 chiuso** (~44/44 pezzo metodo / first example) | Prox: **smells** (cap. successivo) → 1 refactor piccolo su track |
+| **Fowler Refactoring 2ª** | `reading` · cap. 1 ✓ · **cap. 3** ◐ **1/12** ~4/14 pp (4 smell) | Prox: finire cap. 3 → skim 2/4/5 → cap. 6 + 1 refactor su track |
 | Mongo find | confronti, elemMatch, `$and`/`$or` ✓ | prossima lezione (surplus Ven) |
 | track-em-all | SEO ✓ · sitemap ✓ · visualizer ✓ · lazy ✓ · PW 1.65 ✓ · **Episode URL ✓ #135** 30/11 | Prox: sitemap path episode opz. · FA/toastify shell · GSC dopo · *campo prove Fowler* |
 | **Agenti / cloud** *(surplus Ven, lavoro)* | Lab **#1–#7b** ✓ · §2–3 video ☑ · path 8 se serve → 8b | Prox: lab **#8** MCP solo se caso vero, o **#8b** capstone |
@@ -346,6 +346,7 @@ es. `Spiega-lead: CORS 200 vs policy` oppure `Spiega-lead: linearizability`
 
 ## Fatto di recente
 
+- **2026-12-01** — Fowler **cap. 3** ◐ ~4/14 pp: Mysterious Name · Duplicated Code · Long Function · Long Parameter List. Prox: resto cap. 3.
 - **2026-11-30** — Fowler **cap. 1 chiuso** (~44/44 pezzo metodo) + Reflect. Imparato: refactor = piccoli passi + test ogni volta, codice sempre funzionante; oltre ai cataloghi di metodi, conta il processo; codice chiaro per umani → correzioni più semplici/veloci. Prox: smells → 1 refactor su track.
 - **2026-11-30** — Track: **Episode deep-link by URL** ✓ core+polish · mergiato **#135**. Prox: sitemap path opz. · FA/toastify shell.
 - **2026-11-27** — Lab **#7b** HITL ✓. Claude Academy **#10** ◐ (2 lezioni; shared agent = lead/team, poco sul lab). Prox surplus: finire #10 dopo un lab. Prox lab: #8b (o #8 se caso MCP).
