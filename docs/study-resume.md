@@ -156,7 +156,7 @@ es. `Spiega-lead: CORS 200 vs policy` oppure `Spiega-lead: linearizability`
 |--------|----------------|:------:|
 | Lun 30/11 | track: **Episode deep-link by URL** ✓ · **+ Fowler cap. 1** ✓ (~44/44 pezzo metodo) | ☑ |
 | Mar 1/12 | Fowler **cap. 3 Bad Smells** ◐ ~4/14 pp (Mysterious Name · Duplicated Code · Long Function · Long Parameter List) | ◐ |
-| Mer | ripasso ufficio: HITL/leve **oppure** Episode nits / SEO corto | ☐ |
+| Mer 2/12 | ripasso: Episode URL = source of truth (Spiega-lead) ✓ | ☑ |
 | Gio | Next Tier 1: **App Router** (checklist bass-sheets) — se ancora aperto | ☐ |
 | Ven | lab **#8b** capstone (skip #8 MCP finché non serve un caso vero) | ☐ |
 
@@ -203,7 +203,7 @@ es. `Spiega-lead: CORS 200 vs policy` oppure `Spiega-lead: linearizability`
 | **Hook** | *Se la pagina deve aprirsi da sola, l’identità sta nell’URL (`showId`/`season`/`episode`), non in `location.state`. State = ottimizzazione di navigazione interna; deep link / refresh / share richiedono fetch by params (come Person).* |
 | **Skill** | ripasso / Spiega-lead se serve |
 | **Dove** | `EpisodePage.tsx` · `App.tsx` route · `EpisodeCard` Link · track `docs/TODO-LIST.md` In Progress |
-| **Bookmark** | Core+polish ✓ · mergiato **#135** 30/11. **Prox:** sitemap path episode se serve · FA/toastify shell. |
+| **Bookmark** | ✓ #135. *URL porta showId/season/ep → TMDB; `location.state` vive solo nel Link dalla show e sparisce al refresh.* Prox opz.: sitemap path · FA/toastify. |
 
 ### track-em-all — first-load / bundle / `React.lazy`
 
@@ -346,6 +346,7 @@ es. `Spiega-lead: CORS 200 vs policy` oppure `Spiega-lead: linearizability`
 
 ## Fatto di recente
 
+- **2026-12-02** — Ripasso Mer: Episode URL Spiega-lead ✓. Imparato: params in URL = fetch TMDB da soli; `location.state` solo da navigazione (Show→Episode) e si perde al refresh.
 - **2026-12-01** — Fowler **cap. 3** ◐ ~4/14 pp: Mysterious Name · Duplicated Code · Long Function · Long Parameter List. Prox: resto cap. 3.
 - **2026-11-30** — Fowler **cap. 1 chiuso** (~44/44 pezzo metodo) + Reflect. Imparato: refactor = piccoli passi + test ogni volta, codice sempre funzionante; oltre ai cataloghi di metodi, conta il processo; codice chiaro per umani → correzioni più semplici/veloci. Prox: smells → 1 refactor su track.
 - **2026-11-30** — Track: **Episode deep-link by URL** ✓ core+polish · mergiato **#135**. Prox: sitemap path opz. · FA/toastify shell.
