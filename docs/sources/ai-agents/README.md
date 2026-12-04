@@ -117,7 +117,7 @@ Filo = ai-lab. Questi sono **opz.** allineati ai lab.
 | **7** | ☑ 20/11 | Skills / AGENTS.md sul progetto lavoro | L’agente rispetta regole progetto |
 | **7b** | ☑ 27/11 | **HITL / permessi** — cosa può toccare; quando si ferma e chiede te | Sai dove sta il cancello umano vs il loop |
 | **8** | ☐ *opz* | Tool custom o MCP **solo se** un caso lavoro lo chiede | — |
-| **8b** | ☐ | **Capstone** — *un* agent a più passi (piano → tool → verifica → stop) | Complesso = composto, non più API |
+| **8b** | ☑ 04/12 | **Capstone** — *un* agent a più passi (piano → tool → verifica → stop) | Complesso = composto, non più API |
 | **9** | ☐ *opz* | Claude Managed Agents / multi-agent | Solo dopo **8b** (e 5–6) stabili |
 
 Regola: **1–6** obbligatori in ordine. **7 → 7b → 8 (se serve) → 8b → 9**. Non un secondo corso in parallelo. CrewAI / Udemy multi-agent: no finché 8b non è solido.

@@ -157,8 +157,8 @@ es. `Spiega-lead: CORS 200 vs policy` oppure `Spiega-lead: linearizability`
 | Lun 30/11 | track: **Episode deep-link by URL** ✓ · **+ Fowler cap. 1** ✓ (~44/44 pezzo metodo) | ☑ |
 | Mar 1/12 | Fowler **cap. 3 Bad Smells** ◐ ~4/14 pp (Mysterious Name · Duplicated Code · Long Function · Long Parameter List) | ◐ |
 | Mer 2/12 | ripasso: Episode URL = source of truth (Spiega-lead) ✓ | ☑ |
-| Gio | Next Tier 1: **App Router** (checklist bass-sheets) — se ancora aperto | ☐ |
-| Ven | lab **#8b** capstone (skip #8 MCP finché non serve un caso vero) | ☐ |
+| Gio 3/12 | Next Tier 1: **App Router** — layout vs page ✓ (Spiega-lead) | ☑ |
+| Ven 4/12 | lab **#8b** capstone ✓ (cloud track · prompt stretto → risposta corta · AGENTS.md = repo cwd) | ☑ |
 
 **Prox track:** Episode deep-link ✓ mergiato **#135** 30/11 · opz. sitemap path episode · FA/toastify shell.
 
@@ -337,7 +337,7 @@ es. `Spiega-lead: CORS 200 vs policy` oppure `Spiega-lead: linearizability`
 | **Fowler Refactoring 2ª** | `reading` · cap. 1 ✓ · **cap. 3** ◐ **1/12** ~4/14 pp (4 smell) | Prox: finire cap. 3 → skim 2/4/5 → cap. 6 + 1 refactor su track |
 | Mongo find | confronti, elemMatch, `$and`/`$or` ✓ | prossima lezione (surplus Ven) |
 | track-em-all | SEO ✓ · sitemap ✓ · visualizer ✓ · lazy ✓ · PW 1.65 ✓ · **Episode URL ✓ #135** 30/11 | Prox: sitemap path episode opz. · FA/toastify shell · GSC dopo · *campo prove Fowler* |
-| **Agenti / cloud** *(surplus Ven, lavoro)* | Lab **#1–#7b** ✓ · §2–3 video ☑ · path 8 se serve → 8b | Prox: lab **#8** MCP solo se caso vero, o **#8b** capstone |
+| **Agenti / cloud** *(surplus Ven, lavoro)* | Lab **#1–#8b** ✓ · §2–3 video ☑ | Prox: **#8** MCP solo se caso vero · **#9** opz. · Academy #10 surplus |
 | tracking-ds | P0 lavoro | Pages trap ✓ 16/09 |
 | Libri coda | HF SA · Makarevich · DDIA 11–12 surplus · Pragmatic | Dopo avvio Fowler |
 | **Bass / Next.js** *(Gio ripasso + surplus casa)* | [[map-bass-theory]] · checklist `sources/nextjs/raw/bass-sheets-gio-checklist.md` | Gio = concetti (ufficio). Codice/tutorial deep = casa/surplus. Alterna con Fowler idea su Mer/Gio se serve. Sheet: foto → SQL → Supabase (ok 02/10) |
@@ -346,6 +346,8 @@ es. `Spiega-lead: CORS 200 vs policy` oppure `Spiega-lead: linearizability`
 
 ## Fatto di recente
 
+- **2026-12-04** — Lab **#8b** capstone ✓ (cloud + verifica smoke/URL; prompt stretto → risposta corta). Imparato: `settingSources: ["project"]` = `AGENTS.md` del repo in cwd/clone; formato breve si ottiene nel **prompt**. Trap: regole in ai-lab non valgono se cwd=track.
+- **2026-12-03** — Ripasso Gio: App Router layout vs page ✓. Imparato: layout = shell (header/nav/footer); page = contenuto route; layout padre resta al cambio page.
 - **2026-12-02** — Ripasso Mer: Episode URL Spiega-lead ✓. Imparato: params in URL = fetch TMDB da soli; `location.state` solo da navigazione (Show→Episode) e si perde al refresh.
 - **2026-12-01** — Fowler **cap. 3** ◐ ~4/14 pp: Mysterious Name · Duplicated Code · Long Function · Long Parameter List. Prox: resto cap. 3.
 - **2026-11-30** — Fowler **cap. 1 chiuso** (~44/44 pezzo metodo) + Reflect. Imparato: refactor = piccoli passi + test ogni volta, codice sempre funzionante; oltre ai cataloghi di metodi, conta il processo; codice chiaro per umani → correzioni più semplici/veloci. Prox: smells → 1 refactor su track.
@@ -442,4 +444,4 @@ es. `Spiega-lead: CORS 200 vs policy` oppure `Spiega-lead: linearizability`
 5. **Non-core:** Mongo, basso, **lab agenti** = solo surplus (Ven). Agenti: **1 obiettivo**, 1 pomodoro; non + track deep lo stesso giorno. Path: `docs/sources/ai-agents/README.md` (Udemy = solo vocabolario selezionato).
 6. **Ogni ~14 giorni:** «Spiega come un lead» — dimmi la data del giorno.
 
-*Ultimo aggiornamento: 2026-11-30 — Episode #135 mergiato · Fowler cap. 1 ✓ · sett. 30/11–05/12*
+*Ultimo aggiornamento: 2026-12-04 — sett. chiusa: Episode #135 · Fowler smells ◐ · URL ripasso · App Router · lab #8b ✓*
