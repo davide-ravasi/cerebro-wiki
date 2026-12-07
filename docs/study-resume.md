@@ -162,6 +162,16 @@ es. `Spiega-lead: CORS 200 vs policy` oppure `Spiega-lead: linearizability`
 
 **Prox track:** Episode deep-link ✓ mergiato **#135** 30/11 · opz. sitemap path episode · FA/toastify shell.
 
+### Questa settimana (2026-12-07 → 12-12)
+
+| Giorno | Piano (1 riga) | Fatto? |
+|--------|----------------|:------:|
+| Lun 7/12 | track: **1 pezzo** — FA/toastify shell **oppure** sitemap path episode | ☐ |
+| Mar | Fowler **cap. 3** da ~4/14 (resto smells) | ☐ |
+| Mer | ripasso ufficio (smell già letti **oppure** fetch server Next) | ☐ |
+| Gio | Next Tier 1: **fetch sul server** (checklist bass-sheets) | ☐ |
+| Ven | Academy **#10** surplus **oppure** track polish / Mongo corto | ☐ |
+
 ---
 
 ## Da ripassare (attivo — max 3)
@@ -444,4 +454,4 @@ es. `Spiega-lead: CORS 200 vs policy` oppure `Spiega-lead: linearizability`
 5. **Non-core:** Mongo, basso, **lab agenti** = solo surplus (Ven). Agenti: **1 obiettivo**, 1 pomodoro; non + track deep lo stesso giorno. Path: `docs/sources/ai-agents/README.md` (Udemy = solo vocabolario selezionato).
 6. **Ogni ~14 giorni:** «Spiega come un lead» — dimmi la data del giorno.
 
-*Ultimo aggiornamento: 2026-12-04 — sett. chiusa: Episode #135 · Fowler smells ◐ · URL ripasso · App Router · lab #8b ✓*
+*Ultimo aggiornamento: 2026-12-07 — sett. 07–12/12: Lun track (FA shell o sitemap) · Mar Fowler smells · Gio fetch server*
