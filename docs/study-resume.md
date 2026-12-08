@@ -167,7 +167,7 @@ es. `Spiega-lead: CORS 200 vs policy` oppure `Spiega-lead: linearizability`
 | Giorno | Piano (1 riga) | Fatto? |
 |--------|----------------|:------:|
 | Lun 7/12 | track: **toastify fuori dalla shell** ✓ (lazy ToastHost + import dinamici UseToast/UseFavorite) | ☑ |
-| Mar | Fowler **cap. 3** da ~4/14 (resto smells) | ☐ |
+| Mar 8/12 | Fowler **cap. 3** ◐ ~6/14 — + Global Data · Mutable Data · Divergent Change | ◐ |
 | Mer | ripasso ufficio (smell già letti **oppure** fetch server Next) | ☐ |
 | Gio | Next Tier 1: **fetch sul server** (checklist bass-sheets) | ☐ |
 | Ven | Academy **#10** surplus **oppure** track polish / Mongo corto | ☐ |
@@ -344,7 +344,7 @@ es. `Spiega-lead: CORS 200 vs policy` oppure `Spiega-lead: linearizability`
 |------|--------|----------|
 | DDIA cap. 9 | Lettura ✓ · generale **2/2** ✓ 01/10 · **5 gap ZK ✓ 24/09** | **Archivio** (chiuso studio doppio passaggio) |
 | DDIA cap. 9–10 | Path **chiuso** 21/10 (9 doppio passaggio · 10 MR/joins/output) | Archivio · Q&A joins opz. · 11–12 surplus |
-| **Fowler Refactoring 2ª** | `reading` · cap. 1 ✓ · **cap. 3** ◐ **1/12** ~4/14 pp (4 smell) | Prox: finire cap. 3 → skim 2/4/5 → cap. 6 + 1 refactor su track |
+| **Fowler Refactoring 2ª** | `reading` · cap. 1 ✓ · **cap. 3** ◐ **8/12** ~6/14 pp (7 smell) | Prox: resto cap. 3 → skim 2/4/5 → cap. 6 + 1 refactor su track |
 | Mongo find | confronti, elemMatch, `$and`/`$or` ✓ | prossima lezione (surplus Ven) |
 | track-em-all | SEO ✓ · sitemap ✓ · visualizer ✓ · lazy ✓ · PW 1.65 ✓ · Episode URL ✓ #135 · **toastify deferred** ✓ 7/12 | Prox: **FA** — non lazy SearchBar (above-fold); più avanti SVG al posto di `faSearch` o ridurre FA. Sitemap path episode opz. · GSC · *campo prove Fowler* |
 | **Agenti / cloud** *(surplus Ven, lavoro)* | Lab **#1–#8b** ✓ · §2–3 video ☑ | Prox: **#8** MCP solo se caso vero · **#9** opz. · Academy #10 surplus |
@@ -356,6 +356,7 @@ es. `Spiega-lead: CORS 200 vs policy` oppure `Spiega-lead: linearizability`
 
 ## Fatto di recente
 
+- **2026-12-08** — Fowler **cap. 3** ◐ ~6/14: + Global Data · Mutable Data · Divergent Change (sessione corta). Prox: resto smells.
 - **2026-12-07** — Track: **toastify fuori dal chunk iniziale** ✓ (ToastHost lazy + `import()` in UseToast/UseFavorite; analyze ok). Imparato: import statico in shell = bundle iniziale; lazy del host ≠ basta se un hook in Home importa ancora la lib. **FA deferito:** SearchBar above-fold → no lazy; prox SVG al posto di `faSearch` (o ridurre FA).
 - **2026-12-04** — Lab **#8b** capstone ✓ (cloud + verifica smoke/URL; prompt stretto → risposta corta). Imparato: `settingSources: ["project"]` = `AGENTS.md` del repo in cwd/clone; formato breve si ottiene nel **prompt**. Trap: regole in ai-lab non valgono se cwd=track.
 - **2026-12-03** — Ripasso Gio: App Router layout vs page ✓. Imparato: layout = shell (header/nav/footer); page = contenuto route; layout padre resta al cambio page.
