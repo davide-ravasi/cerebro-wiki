@@ -168,7 +168,7 @@ es. `Spiega-lead: CORS 200 vs policy` oppure `Spiega-lead: linearizability`
 |--------|----------------|:------:|
 | Lun 7/12 | track: **toastify fuori dalla shell** ✓ (lazy ToastHost + import dinamici UseToast/UseFavorite) | ☑ |
 | Mar 8/12 | Fowler **cap. 3** ◐ ~6/14 — + Global Data · Mutable Data · Divergent Change | ◐ |
-| Mer | ripasso ufficio (smell già letti **oppure** fetch server Next) | ☐ |
+| Mer 9/12 | ripasso ufficio: **7 smell** Fowler (esempi) — Global/Mutable/Divergent se ancora vaghi | ☐ |
 | Gio | Next Tier 1: **fetch sul server** (checklist bass-sheets) | ☐ |
 | Ven | Academy **#10** surplus **oppure** track polish / Mongo corto | ☐ |
 
