@@ -5,7 +5,7 @@ type: map
 domain: databases
 tags: [map, navigation, databases, mongodb]
 status: evergreen
-updated: 2026-05-19
+updated: 2026-12-09
 ---
 
 # Purpose
@@ -23,6 +23,11 @@ Navigation for **MongoDB** notes: connection, shell, modeling, indexing, and ope
 # Source Notes
 
 - [[source-mongodb-connecting-section]]
+
+# Progress (Node.js Developer Path)
+
+- Done + ripasso 2026-12-09: connecting / mongosh · insert · find (`$elemMatch`, `$and`/`$or`)
+- **Next:** course lesson embedding vs referencing → refresh `raw/.../lesson-05-...` → chat ripasso → promote concept
 
 # Open Threads
 

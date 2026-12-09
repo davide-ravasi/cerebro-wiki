@@ -160,17 +160,19 @@ es. `Spiega-lead: CORS 200 vs policy` oppure `Spiega-lead: linearizability`
 | Gio 3/12 | Next Tier 1: **App Router** — layout vs page ✓ (Spiega-lead) | ☑ |
 | Ven 4/12 | lab **#8b** capstone ✓ (cloud track · prompt stretto → risposta corta · AGENTS.md = repo cwd) | ☑ |
 
-**Prox track:** Episode deep-link ✓ mergiato **#135** 30/11 · opz. sitemap path episode · FA/toastify shell.
+**Prox track:** toastify lazy **PR #136** (ripasso diff → merge → analyze) · poi FA (SVG/`faSearch`, no lazy SearchBar) · Devtools solo DEV · sitemap path episode opz.
 
 ### Questa settimana (2026-12-07 → 12-12)
 
 | Giorno | Piano (1 riga) | Fatto? |
 |--------|----------------|:------:|
-| Lun 7/12 | track: **toastify fuori dalla shell** ✓ (lazy ToastHost + import dinamici UseToast/UseFavorite) | ☑ |
+| Lun 7/12 | track: **toastify fuori dalla shell** ✓ (codice; PR **#136** aperta) | ☑ |
 | Mar 8/12 | Fowler **cap. 3** ◐ ~6/14 — + Global Data · Mutable Data · Divergent Change | ◐ |
-| Mer 9/12 | ripasso ufficio: **7 smell** Fowler (esempi) — Global/Mutable/Divergent se ancora vaghi | ☐ |
+| Mer 9/12 | **Mongo ripasso** ✓ (conn · insert · find / `$elemMatch` · `$and` vs implicito) — #136 rimandato | ☑ |
 | Gio | Next Tier 1: **fetch sul server** (checklist bass-sheets) | ☐ |
-| Ven | Academy **#10** surplus **oppure** track polish / Mongo corto | ☐ |
+| Ven | ripasso ufficio: **7 smell** Fowler *(swap solo questa sett.)* · opz. surplus Mongo lesson-05 | ☐ |
+
+
 
 ---
 
@@ -345,8 +347,8 @@ es. `Spiega-lead: CORS 200 vs policy` oppure `Spiega-lead: linearizability`
 | DDIA cap. 9 | Lettura ✓ · generale **2/2** ✓ 01/10 · **5 gap ZK ✓ 24/09** | **Archivio** (chiuso studio doppio passaggio) |
 | DDIA cap. 9–10 | Path **chiuso** 21/10 (9 doppio passaggio · 10 MR/joins/output) | Archivio · Q&A joins opz. · 11–12 surplus |
 | **Fowler Refactoring 2ª** | `reading` · cap. 1 ✓ · **cap. 3** ◐ **8/12** ~6/14 pp (7 smell) | Prox: resto cap. 3 → skim 2/4/5 → cap. 6 + 1 refactor su track |
-| Mongo find | confronti, elemMatch, `$and`/`$or` ✓ | prossima lezione (surplus Ven) |
-| track-em-all | SEO ✓ · sitemap ✓ · visualizer ✓ · lazy ✓ · PW 1.65 ✓ · Episode URL ✓ #135 · **toastify deferred** ✓ 7/12 | Prox: **FA** — non lazy SearchBar (above-fold); più avanti SVG al posto di `faSearch` o ridurre FA. Sitemap path episode opz. · GSC · *campo prove Fowler* |
+| **Mongo Node path** | Conn · mongosh · insert · find ✓ · ripasso 09/12 ✓ | **Prox:** corso **lesson-05 embedding vs referencing** → appunti raw → ripasso in chat · poi promote concept |
+| track-em-all | SEO ✓ · sitemap ✓ · visualizer ✓ · lazy ✓ · PW 1.65 ✓ · Episode ✓ #135 · toastify lazy **#136** (aperta) | Prox: merge #136 + analyze · FA SVG search · Devtools DEV · sitemap episode opz. |
 | **Agenti / cloud** *(surplus Ven, lavoro)* | Lab **#1–#8b** ✓ · §2–3 video ☑ | Prox: **#8** MCP solo se caso vero · **#9** opz. · Academy #10 surplus |
 | tracking-ds | P0 lavoro | Pages trap ✓ 16/09 |
 | Libri coda | HF SA · Makarevich · DDIA 11–12 surplus · Pragmatic | Dopo avvio Fowler |
@@ -356,6 +358,7 @@ es. `Spiega-lead: CORS 200 vs policy` oppure `Spiega-lead: linearizability`
 
 ## Fatto di recente
 
+- **2026-12-09** — Mongo ripasso ✓ (connection string / mongosh · insertOne/Many · find: confronti, `$elemMatch`, AND implicito vs `$and` + `$or`). Checkpoint 3/3. Prox: **lesson-05 embedding vs referencing** sul corso + rivedere appunti in chat. #136 track ancora aperta.
 - **2026-12-08** — Fowler **cap. 3** ◐ ~6/14: + Global Data · Mutable Data · Divergent Change (sessione corta). Prox: resto smells.
 - **2026-12-07** — Track: **toastify fuori dal chunk iniziale** ✓ (ToastHost lazy + `import()` in UseToast/UseFavorite; analyze ok). Imparato: import statico in shell = bundle iniziale; lazy del host ≠ basta se un hook in Home importa ancora la lib. **FA deferito:** SearchBar above-fold → no lazy; prox SVG al posto di `faSearch` (o ridurre FA).
 - **2026-12-04** — Lab **#8b** capstone ✓ (cloud + verifica smoke/URL; prompt stretto → risposta corta). Imparato: `settingSources: ["project"]` = `AGENTS.md` del repo in cwd/clone; formato breve si ottiene nel **prompt**. Trap: regole in ai-lab non valgono se cwd=track.
@@ -456,4 +459,4 @@ es. `Spiega-lead: CORS 200 vs policy` oppure `Spiega-lead: linearizability`
 5. **Non-core:** Mongo, basso, **lab agenti** = solo surplus (Ven). Agenti: **1 obiettivo**, 1 pomodoro; non + track deep lo stesso giorno. Path: `docs/sources/ai-agents/README.md` (Udemy = solo vocabolario selezionato).
 6. **Ogni ~14 giorni:** «Spiega come un lead» — dimmi la data del giorno.
 
-*Ultimo aggiornamento: 2026-12-07 — toastify deferred ✓ · prox FA shell · Mar Fowler smells · Gio fetch server*
+*Ultimo aggiornamento: 2026-12-09 — Mer: Mongo ripasso ✓; prox Mongo = lesson-05 embed/ref + appunti; #136 ancora da chiudere; Ven smell Fowler (swap); Gio fetch server*
