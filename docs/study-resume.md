@@ -169,7 +169,7 @@ es. `Spiega-lead: CORS 200 vs policy` oppure `Spiega-lead: linearizability`
 | Lun 7/12 | track: **toastify fuori dalla shell** ✓ (codice; PR **#136** aperta) | ☑ |
 | Mar 8/12 | Fowler **cap. 3** ◐ ~6/14 — + Global Data · Mutable Data · Divergent Change | ◐ |
 | Mer 9/12 | **Mongo ripasso** ✓ (conn · insert · find / `$elemMatch` · `$and` vs implicito) — #136 rimandato | ☑ |
-| Gio | Next Tier 1: **fetch sul server** (checklist bass-sheets) | ☐ |
+| Gio 10/12 | Next Tier 1: **fetch sul server** ✓ (async page/SC; useEffect ≠ primo load; CC solo UI + props) | ☑ |
 | Ven | ripasso ufficio: **7 smell** Fowler *(swap solo questa sett.)* · opz. surplus Mongo lesson-05 | ☐ |
 
 
@@ -352,12 +352,13 @@ es. `Spiega-lead: CORS 200 vs policy` oppure `Spiega-lead: linearizability`
 | **Agenti / cloud** *(surplus Ven, lavoro)* | Lab **#1–#8b** ✓ · §2–3 video ☑ | Prox: **#8** MCP solo se caso vero · **#9** opz. · Academy #10 surplus |
 | tracking-ds | P0 lavoro | Pages trap ✓ 16/09 |
 | Libri coda | HF SA · Makarevich · DDIA 11–12 surplus · Pragmatic | Dopo avvio Fowler |
-| **Bass / Next.js** *(Gio ripasso + surplus casa)* | [[map-bass-theory]] · checklist `sources/nextjs/raw/bass-sheets-gio-checklist.md` | Gio = concetti (ufficio). Codice/tutorial deep = casa/surplus. Alterna con Fowler idea su Mer/Gio se serve. Sheet: foto → SQL → Supabase (ok 02/10) |
+| **Bass / Next.js** *(Gio ripasso + surplus casa)* | SC/CC ✓ · App Router ✓ · **fetch server ✓ 10/12** · checklist `sources/nextjs/raw/bass-sheets-gio-checklist.md` | Prox Gio: **env** `NEXT_PUBLIC_*` vs secret. Codice deep = casa/surplus. |
 
 ---
 
 ## Fatto di recente
 
+- **2026-12-10** — Next Gio: **fetch sul server** ✓. Imparato: primo load = `await` in page/SC; `useEffect` = paint vuoto + round-trip; CC solo pezzo interattivo, dati via props. Prox Gio: env.
 - **2026-12-09** — Mongo ripasso ✓ (connection string / mongosh · insertOne/Many · find: confronti, `$elemMatch`, AND implicito vs `$and` + `$or`). Checkpoint 3/3. Prox: **lesson-05 embedding vs referencing** sul corso + rivedere appunti in chat. #136 track ancora aperta.
 - **2026-12-08** — Fowler **cap. 3** ◐ ~6/14: + Global Data · Mutable Data · Divergent Change (sessione corta). Prox: resto smells.
 - **2026-12-07** — Track: **toastify fuori dal chunk iniziale** ✓ (ToastHost lazy + `import()` in UseToast/UseFavorite; analyze ok). Imparato: import statico in shell = bundle iniziale; lazy del host ≠ basta se un hook in Home importa ancora la lib. **FA deferito:** SearchBar above-fold → no lazy; prox SVG al posto di `faSearch` (o ridurre FA).
@@ -459,4 +460,4 @@ es. `Spiega-lead: CORS 200 vs policy` oppure `Spiega-lead: linearizability`
 5. **Non-core:** Mongo, basso, **lab agenti** = solo surplus (Ven). Agenti: **1 obiettivo**, 1 pomodoro; non + track deep lo stesso giorno. Path: `docs/sources/ai-agents/README.md` (Udemy = solo vocabolario selezionato).
 6. **Ogni ~14 giorni:** «Spiega come un lead» — dimmi la data del giorno.
 
-*Ultimo aggiornamento: 2026-12-09 — Mer: Mongo ripasso ✓; prox Mongo = lesson-05 embed/ref + appunti; #136 ancora da chiudere; Ven smell Fowler (swap); Gio fetch server*
+*Ultimo aggiornamento: 2026-12-10 — Gio: Next fetch server ✓; prox Gio = env; Ven smell Fowler (swap); Mongo prox = lesson-05; #136 ancora aperta*

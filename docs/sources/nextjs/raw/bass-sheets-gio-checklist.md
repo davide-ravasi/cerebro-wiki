@@ -9,7 +9,7 @@
 
 1. [x] **Server vs Client Components** — default server; `"use client"` solo per stato/eventi ✓ 29/10
 2. [x] **App Router** — `app/`, `layout.tsx`, `page.tsx`, nested ✓ 03/12 (layout = shell; page = contenuto; nested = layout si impilano)
-3. [ ] **Data fetching sul server** — async page / SC; niente `useEffect` per il primo load
+3. [x] **Data fetching sul server** — async page / SC; niente `useEffect` per il primo load ✓ 10/12
 4. [ ] **Env** — `NEXT_PUBLIC_*` vs secret solo server (`.env.local` Supabase)
 
 Poi, se resta tempo: **routing** (`[id]`, `Link` / `redirect`).
